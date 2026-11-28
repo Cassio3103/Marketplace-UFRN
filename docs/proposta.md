@@ -23,19 +23,17 @@ O **IMDConecta** é um marketplace peer-to-peer que conecta estudantes da UFRN q
 
 **Hipótese de valor:** Acredito que estudantes da UFRN vão usar uma plataforma para buscar e oferecer monitoria e freelas acadêmicos entre pares porque isso resolve uma lacuna que o WhatsApp e a monitoria formal não cobrem — busca estruturada por disciplina/habilidade, dentro de uma comunidade de confiança.
 
-**Dentro do MVP:**
+**Dentro do MVP (entregue):**
 - Cadastro com e-mail institucional (@ufrn.edu.br)
-- Criar anúncio (título, disciplina ou categoria de habilidade, descrição, preço, disponibilidade)
-- Busca com filtro por disciplina e por categoria de habilidade
-- Contato direto via link externo (ex: WhatsApp)
-- Perfil simples do usuário (nome, curso, período)
-- Tipos de trabalhos a serem executados e vendidos entre alunos
+- Criar anúncio autenticado, com categoria (lista fixa)
+- Busca com filtro por categoria e por disciplina
+- Detalhe do anúncio com link de contato (WhatsApp)
 
-**Fora do MVP (explicitamente):**
-- Pagamento integrado na plataforma
-- Chat interno
-- Sistema de avaliação/reputação
-- Outras categorias (venda de material, carona)
+**Fora do MVP (próximos passos):**
+- Pagamento, chat interno e avaliação/reputação
+- Perfil do usuário (US6), editar e excluir anúncio (US7), listar meus anúncios (US8)
+- Regra "Monitoria exige disciplina" (US3b)
+- Front-end em Vue: o MVP foi entregue como API REST
 
 **Critérios de "pronto" do MVP:** um estudante autenticado consegue publicar um anúncio de monitoria ou freela, e outro estudante consegue encontrá-lo via busca filtrada e entrar em contato, sem intervenção manual.
 
@@ -52,6 +50,8 @@ O **IMDConecta** é um marketplace peer-to-peer que conecta estudantes da UFRN q
 
 - **Back-end:** Java + Spring Boot — ecossistema maduro, documentação extensa, forte suporte a APIs REST e persistência de dados (JPA/Hibernate), facilitando a construção rápida do domínio de anúncios/usuários.
 - **Front-end:** Vue.js — curva de aprendizado mais suave que outras opções JS (sintaxe de template próxima do HTML), adequado ao contexto de desenvolvimento solo com prazo curto. A comunicação com o back-end ocorre via API REST, tornando a escolha do framework front-end independente da lógica de negócio.
+
+(previsto, não entregue nesta fase)
 
 ---
 
