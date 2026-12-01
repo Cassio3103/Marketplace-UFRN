@@ -33,6 +33,37 @@ docker compose up --build
 
 A API sobe em `http://localhost:8080`, com o PostgreSQL já configurado. Para parar e apagar o banco: `docker compose down -v`.
 
+## Demonstração do fluxo do MVP
+
+Com `docker compose up --build` rodando, em outro terminal:
+
+```bash
+# 1. Cadastro (201)
+curl -i -X POST http://localhost:8080/api/usuarios \
+  -H "Content-Type: application/json" \
+  -d '{"nome":"Aluno Teste","email":"aluno@ufrn.edu.br","senha":"senha123"}'
+
+# 2. E-mail fora do domínio (400, mensagem citando @ufrn.edu.br)
+curl -i -X POST http://localhost:8080/api/usuarios \
+  -H "Content-Type: application/json" \
+  -d '{"nome":"Aluno Teste","email":"aluno@gmail.com","senha":"senha123"}'
+
+# 3. Criar anúncio autenticado (201)
+curl -i -u aluno@ufrn.edu.br:senha123 -X POST http://localhost:8080/api/anuncios \
+  -H "Content-Type: application/json" \
+  -d '{"titulo":"Monitoria de Cálculo 1","categoria":"MONITORIA","disciplina":"Cálculo 1","descricao":"Revisão de limites e derivadas","preco":30.00,"disponibilidade":"Seg e qua à tarde","contato":"84999990000"}'
+
+# 4. Buscar todos e filtrar por categoria e disciplina (200)
+curl -i -u aluno@ufrn.edu.br:senha123 "http://localhost:8080/api/anuncios"
+curl -i -u aluno@ufrn.edu.br:senha123 "http://localhost:8080/api/anuncios?categoria=MONITORIA&disciplina=Cálculo%201"
+
+# 5. Detalhe com link de contato (200) e anúncio inexistente (404)
+curl -i -u aluno@ufrn.edu.br:senha123 http://localhost:8080/api/anuncios/1
+curl -i -u aluno@ufrn.edu.br:senha123 http://localhost:8080/api/anuncios/99
+```
+
+Os dados ficam no volume `pgdata` e sobrevivem a `docker compose down`. Para apagar o banco e recomeçar do zero: `docker compose down -v`.
+
 ## Como executar o backend
 
 ### Pré-requisitos

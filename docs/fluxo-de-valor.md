@@ -57,7 +57,7 @@ O mesmo padrão aparece na Sprint 1: a US1 ficou 34 dos 37 dias do lead time esp
 - **Responsável e prazo:** Cássio, 30/11.
 - **Métrica-alvo:** espera média entre entrar no Sprint Backlog e entrar em "Em progresso" ≤ 24 h corridas.
 - **Antes:** 46 h 54 min (US2, US4 e US5).
-- **Depois:** *(preencher com T8, T5 e os demais cartões que passarem pelo Sprint Backlog depois da mudança)*.
+- **Depois:** *não medido de forma conclusiva dentro do prazo.* O limite de 2 cartões no Sprint Backlog foi aplicado em 28/11, mas a janela até a entrega (cerca de 2 dias) e a amostra (T8, T5 e T6) não dão uma média confiável.
 
 A mudança limita a fila comprometida e faz o quadro mostrar o compromisso real, mas **não aumenta a capacidade** de trabalho por dia. Por isso ela reduz a espera medida, e não necessariamente o tempo do pedido até o merge.
 
@@ -66,4 +66,4 @@ A mudança limita a fila comprometida e faz o quadro mostrar o compromisso real,
 - Amostra de 3 itens, todos de uma mesma sprint e de uma só pessoa.
 - Duas horas de início são estimadas (US2 e US5), e o ponto de compromisso (24/11 ~23h40) também.
 - As automações do GitHub Projects mudam as colunas quando um PR é aberto ou fechado, então o histórico do quadro por coluna é aproximado, e por isso os tempos usam commits e PRs.
-- A janela de medição da melhoria é de cerca de 2 dias, e não de uma semana.
+  - A janela de medição da melhoria é de cerca de 2 dias, e não de uma semana.

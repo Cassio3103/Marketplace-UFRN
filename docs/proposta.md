@@ -15,7 +15,7 @@ O **IMDConecta** é um marketplace peer-to-peer que conecta estudantes da UFRN q
 
 **Problema específico:** ausência de um canal estruturado e buscável para encontrar apoio acadêmico pontual entre pares, fora do processo formal de monitoria.
 
-**Evidência:** _(preencher com resultado do formulário de validação, se/quando aplicado)._ _Para a evidência, farei um formulário de pesquisa para saber se os alunos concordariam com um sistema como esse na escala da UFRN._
+**Evidência:** o formulário de validação planejado na Sprint 0 não foi aplicado. O problema descrito é uma hipótese ainda não validada com usuários, e isso é uma limitação deste projeto.
 
 ---
 
